@@ -1,0 +1,155 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:#EEF1FF;
+}
+
+.navbar{
+    display: flex;
+    background-color: #D2DAFF;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 0px 20px;
+    margin: 3px;
+}
+
+.logo img{
+    width: 250px;
+    height: 150px;
+    transition: all 0.3s;
+}
+
+.logo img:hover{
+    transform: scale(1.2);
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    color: black;
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    font-weight: bold;
+    color: whitesmoke;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.hero{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.hero-content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero-content h1{
+    font-size: 50px;
+    text-shadow: 5px 5px 10px;
+}
+
+.hero-content p{
+    font-size: 20px;
+}
+
+.hero-content a button{
+    background-color: #D2DAFF;
+    height: 30px;
+    padding: 0px 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px;
+    font-weight: bold;
+}
+
+.hero-content a button:hover{
+    color: whitesmoke;
+    height: 30px;
+    font-size: 18px;
+}
+
+.producto-destacado{
+    display: flex;
+    padding: 40px;
+    margin: 40px;
+    border-radius: 15px;
+}
+
+.producto-img img{
+    width: 400px;
+    border-radius: 10px;
+}
+
+.contenido-producto{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0px 80px;
+    justify-content: center;
+}
+
+.galeria{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 40px;
+}
+
+.card{
+    background-color: #F8F3CE;
+    border-radius: 10px;
+    width: 350px;
+    padding: 10px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button{
+    margin-top: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    text-shadow: whitesmoke;
+}
+
+.contents{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 40px;
+}
+
+.card-1{
+    font-family: cursive;
+    text-decoration: double;
+    text-shadow: darkslategray;
+    justify-content: space-evenly;
+    width: 600px;
+}
+
+.card-1 h2{
+    text-align: center;
+}
